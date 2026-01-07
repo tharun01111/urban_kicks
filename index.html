@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    .footer-link {
+      color: #d1d5db;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: #ffffff;
+      cursor: pointer;
+    }
+  </style>
+
+  <body
+    style="font-family: IBM Plex Sans, sans-serif; font-optical-sizing: auto"
+  >
+    <!-- Navbar starts  -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">URBAN KICKS</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" target="_blank" href="./about.html"
+                >About us</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" target="_blank" href="./contact.html"
+                >Contact</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Login</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar ends -->
+
+    <!-- Container fluid starts.. -->
+    <div class="container-fluid">
+      <!-- Banner starts -->
+
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://shotkit.com/wp-content/uploads/2023/08/tips_how_to_photograph_shoes_horizontal_1.jpg?utm_source=chatgpt.com"
+              class="d-block w-100"
+              alt="..."
+              style="height: 600px; object-fit: cover"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Redefining Street Luxury</h5>
+              <p>
+                Handcrafted designer sneakers built for comfort, style, and
+                everyday dominance.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1575891942688-395c4fd38fb8?q=80&w=1190&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100"
+              alt="..."
+              style="height: 600px; object-fit: cover"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Limited Edition Drops</h5>
+              <p>
+                Exclusive designs. Limited stock. Once gone, never restocked.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1695349090475-9e2cf10c719a?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100"
+              alt="..."
+              style="height: 600px; object-fit: cover"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Walk Different</h5>
+              <p>
+                Where fashion meets performance. Designed for those who lead,
+                not follow.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!-- Banner ends -->
+    </div>
+    <!-- Container fluid ends.. -->
+
+    <!-- Container Startss.. -->
+    <div class="container mt-4">
+      <div class="alert alert-info text-center">
+        Next limited-edition drop goes live in
+        <span class="badge bg-success"></span>12:04:05</span>
+      </div>
+
+      <div
+        class="row"
+        style="
+          font-family: IBM Plex Sans, sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+        "
+      >
+        <h2
+          class="display-6 text-center"
+          style="font-family: BBH Bogle, sans-serif"
+        >
+          Crafted for Those Who Lead
+        </h2>
+        <p>
+          Every pair is designed with precision, using premium materials and
+          modern silhouettes. Our shoes are built to deliver comfort without
+          compromising on style, making them perfect for both everyday wear and
+          standout moments. From cushioned soles to breathable linings, every
+          detail is engineered for long-lasting comfort. Style should never slow
+          you down, and our designs ensure you move confidently from day to
+          night.
+        </p>
+      </div>
+
+      <div class="row text-center">
+        <div class="col">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1607893468743-faf167bd6307?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1723867335796-ae36371e68dc?q=80&w=1114&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1590884226650-3611f205c13e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Njh8fHN0cmVldHdlYXIlMjBzbmVha2VycyUyMGNpdHl8ZW58MHx8MHx8fDA%3D"
+              class="card-img-top"
+              alt="..."
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://media.istockphoto.com/id/1345226228/photo/male-legs-in-jeans-and-white-sneakers-on-background-of-concrete-stairs.jpg?s=2048x2048&w=is&k=20&c=XvwwwYeKyaHlN9ZadblY40leY_vjeX0Fh60F9_Z9d7Y="
+              class="card-img-top"
+              alt="..."
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Container ends -->
+
+    <footer class="bg-dark text-white pt-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5 class="display-6" style="font-family: BBH Bogle, sans-serif">
+              URBAN KICKS
+            </h5>
+            <p>
+              Premium designer footwear crafted for comfort, style, and
+              confidence.
+            </p>
+            <ul class="list-unstyled">
+              <li class="fw-semibold">Walk Different</li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5 class="text-uppercase text-white">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-decoration-none footer-link">Home</a>
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none footer-link">Shop</a>
+              </li>
+              <li>
+                <a
+                  href="./about.html"
+                  target="_blank"
+                  class="text-decoration-none footer-link"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./contact.html"
+                  target="_blank"
+                  class="text-decoration-none footer-link"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5 class="text-uppercase">Contact</h5>
+            <p class="footer-link mb-1">support@urbankicks.com</p>
+            <p class="footer-link">India</p>
+          </div>
+          <hr class="border-secondary" />
+
+          <div class="text-center pb-2 footer-link">
+            © 2025 Urban Kicks. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>
